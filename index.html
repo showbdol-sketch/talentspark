@@ -1,657 +1,278 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <title>TalentSpark 2026</title>
-
-    <style>
-
-        /* Basic settings */
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-            font-family: Arial, sans-serif;
-        }
-
-        body {
-            background-color: #fff5f8;
-            color: #333;
-        }
-
-        /* Navigation bar */
-        header {
-            background-color: #7b1fa2;
-            color: white;
-            padding: 18px 8%;
-
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-        }
-
-        .logo {
-            font-size: 25px;
-            font-weight: bold;
-        }
-
-        nav a {
-            color: white;
-            text-decoration: none;
-            margin-left: 20px;
-        }
-
-        nav a:hover {
-            color: #ffd54f;
-        }
-
-        /* Home section */
-        .home {
-            height: 500px;
-
-            display: flex;
-            justify-content: center;
-            align-items: center;
-
-            text-align: center;
-
-            background: linear-gradient(
-                135deg,
-                #7b1fa2,
-                #e91e63
-            );
-
-            color: white;
-            padding: 20px;
-        }
-
-        .home h1 {
-            font-size: 60px;
-            margin-bottom: 15px;
-        }
-
-        .home h2 {
-            font-size: 28px;
-            margin-bottom: 15px;
-        }
-
-        .home p {
-            font-size: 18px;
-            max-width: 650px;
-            margin: auto;
-        }
-
-        .button {
-            display: inline-block;
-
-            margin-top: 25px;
-
-            padding: 13px 30px;
-
-            background-color: #ffd54f;
-            color: #333;
-
-            text-decoration: none;
-
-            border-radius: 25px;
-
-            font-weight: bold;
-        }
-
-        .button:hover {
-            background-color: white;
-        }
-
-        /* Common section */
-        section {
-            padding: 60px 8%;
-            text-align: center;
-        }
-
-        section h2 {
-            color: #7b1fa2;
-            font-size: 35px;
-            margin-bottom: 25px;
-        }
-
-        /* About */
-        .about {
-            max-width: 800px;
-            margin: auto;
-
-            line-height: 1.8;
-            font-size: 17px;
-        }
-
-        /* Talent cards */
-        .cards {
-            display: grid;
-
-            grid-template-columns:
-            repeat(auto-fit, minmax(200px, 1fr));
-
-            gap: 25px;
-
-            margin-top: 30px;
-        }
-
-        .card {
-            background-color: white;
-
-            padding: 30px 20px;
-
-            border-radius: 12px;
-
-            box-shadow:
-            0 4px 10px rgba(0,0,0,0.1);
-
-            transition: 0.3s;
-        }
-
-        .card:hover {
-            transform: translateY(-8px);
-        }
-
-        .icon {
-            font-size: 45px;
-            margin-bottom: 15px;
-        }
-
-        .card h3 {
-            color: #e91e63;
-            margin-bottom: 10px;
-        }
-
-        /* Schedule */
-        .schedule {
-            max-width: 700px;
-            margin: auto;
-        }
-
-        .event {
-            background-color: white;
-
-            margin: 15px 0;
-
-            padding: 18px;
-
-            border-left: 5px solid #7b1fa2;
-
-            text-align: left;
-
-            border-radius: 5px;
-        }
-
-        .event strong {
-            color: #7b1fa2;
-        }
-
-        /* Prizes */
-        .prize {
-            font-size: 30px;
-            margin-bottom: 10px;
-        }
-
-        /* Registration form */
-        form {
-            background-color: white;
-
-            max-width: 500px;
-
-            margin: 30px auto;
-
-            padding: 30px;
-
-            border-radius: 12px;
-
-            box-shadow:
-            0 4px 10px rgba(0,0,0,0.1);
-        }
-
-        input,
-        select {
-
-            width: 100%;
-
-            padding: 12px;
-
-            margin: 10px 0;
-
-            border: 1px solid #ccc;
-
-            border-radius: 6px;
-        }
-
-        button {
-
-            width: 100%;
-
-            padding: 13px;
-
-            margin-top: 10px;
-
-            background-color: #7b1fa2;
-
-            color: white;
-
-            border: none;
-
-            border-radius: 25px;
-
-            font-size: 16px;
-
-            cursor: pointer;
-        }
-
-        button:hover {
-            background-color: #e91e63;
-        }
-
-        /* Footer */
-        footer {
-            background-color: #4a148c;
-
-            color: white;
-
-            text-align: center;
-
-            padding: 25px;
-        }
-
-        /* Mobile view */
-        @media(max-width: 700px) {
-
-            header {
-                flex-direction: column;
-            }
-
-            nav {
-                margin-top: 10px;
-            }
-
-            nav a {
-                margin: 5px;
-            }
-
-            .home h1 {
-                font-size: 40px;
-            }
-
-        }
-
-    </style>
-
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>TalentSpark 2026</title>
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:Arial}
+html{scroll-behavior:smooth}
+body{background:#fff8fc;color:#333}
+
+header{
+    background:#6a1b9a;color:white;padding:18px 7%;
+    display:flex;justify-content:space-between;align-items:center;
+    position:sticky;top:0;z-index:10
+}
+.logo{font-size:25px;font-weight:bold}
+nav a{color:white;text-decoration:none;margin-left:18px;font-weight:bold}
+nav a:hover{color:#ffd740}
+
+.home{
+    min-height:580px;display:flex;justify-content:center;align-items:center;
+    text-align:center;color:white;padding:30px;
+    background:linear-gradient(135deg,#6a1b9a,#e91e63,#ff5722)
+}
+.home h1{font-size:58px;margin-bottom:15px}
+.home h2{color:#ffd740;margin-bottom:18px}
+.home p{max-width:650px;line-height:1.7;font-size:18px;margin:auto}
+.button{
+    display:inline-block;margin-top:25px;padding:14px 30px;
+    background:#ffd740;color:#4a148c;text-decoration:none;
+    border-radius:30px;font-weight:bold
+}
+.button:hover{background:white}
+
+section{padding:60px 8%;text-align:center}
+section h2{color:#7b1fa2;font-size:35px;margin-bottom:18px}
+.desc{max-width:750px;margin:auto;line-height:1.8}
+
+.about{
+    background:white;max-width:800px;margin:25px auto;
+    padding:30px;border-radius:15px;
+    border-top:6px solid #e91e63;
+    box-shadow:0 5px 15px #ddd
+}
+
+#talents{background:#f3e5f5}
+.cards{
+    display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+    gap:22px;margin-top:30px
+}
+.card{
+    background:white;padding:25px;border-radius:15px;
+    box-shadow:0 5px 15px #ddd;border-top:6px solid #e91e63;
+    transition:.3s
+}
+.card:hover{transform:translateY(-7px)}
+.icon{font-size:50px;margin-bottom:12px}
+.card h3{color:#e91e63;margin-bottom:10px}
+
+#schedule{background:#e8eaf6}
+.schedule{max-width:700px;margin:25px auto;text-align:left}
+.event{
+    background:white;margin:15px 0;padding:18px;
+    border-left:6px solid #7b1fa2;border-radius:8px;
+    box-shadow:0 3px 10px #ddd
+}
+.event:hover{border-left-color:#e91e63}
+.event strong{color:#7b1fa2}
+
+#prizes{background:#fff3e0}
+.prize{font-size:50px}
+.prize-card{border-top-color:#ff9800}
+.prize-card h3{color:#ff6f00}
+
+#register{background:#e1f5fe}
+form{
+    background:white;max-width:500px;margin:25px auto;padding:30px;
+    border-radius:15px;box-shadow:0 5px 20px #ccc;
+    border-top:6px solid #2196f3
+}
+input,select{
+    width:100%;padding:13px;margin:9px 0;
+    border:1px solid #ccc;border-radius:7px
+}
+button{
+    width:100%;padding:13px;margin-top:10px;
+    background:linear-gradient(90deg,#7b1fa2,#e91e63);
+    color:white;border:0;border-radius:25px;
+    font-weight:bold;cursor:pointer
+}
+button:hover{background:#ff5722}
+
+footer{
+    background:#4a148c;color:white;text-align:center;
+    padding:25px;line-height:1.8
+}
+footer span{color:#ffd740}
+
+#countdown{
+    margin:20px auto;font-size:24px;font-weight:bold;color:#ffd740
+}
+
+@media(max-width:700px){
+    header{flex-direction:column}
+    nav{margin-top:10px}
+    nav a{margin:5px;font-size:13px}
+    .home h1{font-size:40px}
+}
+</style>
 </head>
-
 
 <body>
 
-
-    <!-- Navigation -->
-
-    <header>
-
-        <div class="logo">
-            🎤 TalentSpark
-        </div>
-
-        <nav>
-
-            <a href="#home">Home</a>
-
-            <a href="#about">About</a>
-
-            <a href="#talents">Categories</a>
-
-            <a href="#schedule">Schedule</a>
-
-            <a href="#register">Register</a>
-
-        </nav>
-
-    </header>
-
-
-    <!-- Home -->
-
-    <section class="home" id="home">
-
-        <div>
-
-            <h1>🎤 TalentSpark 2026</h1>
-
-            <h2>College Talent Show</h2>
-
-            <p>
-                Your talent deserves a stage!
-                Show your skills, entertain the crowd
-                and become the next TalentSpark champion.
-            </p>
-
-            <a href="#register" class="button">
-                Register Now
-            </a>
-
-        </div>
-
-    </section>
-
-
-    <!-- About -->
-
-    <section id="about">
-
-        <h2>✨ About TalentSpark</h2>
-
-        <p class="about">
-
-            TalentSpark is a college talent show that gives
-            students an opportunity to showcase their skills
-            and creativity.
-
-            Students can participate in singing, dancing,
-            instrumental music, stand-up comedy and other
-            special talents.
-
-        </p>
-
-    </section>
-
-
-    <!-- Talent Categories -->
-
-    <section id="talents">
-
-        <h2>🎭 Talent Categories</h2>
-
-        <div class="cards">
-
-
-            <div class="card">
-
-                <div class="icon">
-                    🎤
-                </div>
-
-                <h3>Singing</h3>
-
-                <p>
-                    Showcase your voice and musical talent.
-                </p>
-
-            </div>
-
-
-            <div class="card">
-
-                <div class="icon">
-                    💃
-                </div>
-
-                <h3>Dancing</h3>
-
-                <p>
-                    Bring your best dance performance to the stage.
-                </p>
-
-            </div>
-
-
-            <div class="card">
-
-                <div class="icon">
-                    🎸
-                </div>
-
-                <h3>Instrumental</h3>
-
-                <p>
-                    Perform using your favourite musical instrument.
-                </p>
-
-            </div>
-
-
-            <div class="card">
-
-                <div class="icon">
-                    🎭
-                </div>
-
-                <h3>Special Talent</h3>
-
-                <p>
-                    Show us any unique skill or performance.
-                </p>
-
-            </div>
-
-
-        </div>
-
-    </section>
-
-
-    <!-- Schedule -->
-
-    <section id="schedule">
-
-        <h2>🕒 Event Schedule</h2>
-
-        <div class="schedule">
-
-
-            <div class="event">
-
-                <strong>09:00 AM</strong>
-
-                — Registration
-
-            </div>
-
-
-            <div class="event">
-
-                <strong>10:00 AM</strong>
-
-                — Auditions
-
-            </div>
-
-
-            <div class="event">
-
-                <strong>01:00 PM</strong>
-
-                — Lunch Break
-
-            </div>
-
-
-            <div class="event">
-
-                <strong>02:00 PM</strong>
-
-                — Final Performances
-
-            </div>
-
-
-            <div class="event">
-
-                <strong>05:00 PM</strong>
-
-                — Judges' Results
-
-            </div>
-
-
-            <div class="event">
-
-                <strong>05:30 PM</strong>
-
-                — Prize Distribution
-
-            </div>
-
-
-        </div>
-
-    </section>
-
-
-    <!-- Prizes -->
-
-    <section id="prizes">
-
-        <h2>🏆 Prizes</h2>
-
-        <div class="cards">
-
-
-            <div class="card">
-
-                <div class="prize">
-                    🥇
-                </div>
-
-                <h3>1st Prize</h3>
-
-                <p>₹10,000 + Trophy</p>
-
-            </div>
-
-
-            <div class="card">
-
-                <div class="prize">
-                    🥈
-                </div>
-
-                <h3>2nd Prize</h3>
-
-                <p>₹5,000 + Trophy</p>
-
-            </div>
-
-
-            <div class="card">
-
-                <div class="prize">
-                    🥉
-                </div>
-
-                <h3>3rd Prize</h3>
-
-                <p>₹3,000 + Trophy</p>
-
-            </div>
-
-
-        </div>
-
-    </section>
-
-
-    <!-- Registration -->
-
-    <section id="register">
-
-        <h2>📝 Register for TalentSpark</h2>
-
-        <form onsubmit="registerUser(event)">
-
-            <input
-                type="text"
-                id="name"
-                placeholder="Enter your name"
-                required
-            >
-
-            <input
-                type="email"
-                id="email"
-                placeholder="Enter your email"
-                required
-            >
-
-            <input
-                type="text"
-                id="college"
-                placeholder="Enter your college name"
-                required
-            >
-
-            <select id="talent" required>
-
-                <option value="">
-                    Select your talent
-                </option>
-
-                <option>Singing</option>
-
-                <option>Dancing</option>
-
-                <option>Instrumental</option>
-
-                <option>Special Talent</option>
-
-            </select>
-
-
-            <button type="submit">
-                SUBMIT REGISTRATION
-            </button>
-
-        </form>
-
-    </section>
-
-
-    <!-- Footer -->
-
-    <footer>
-
+<header>
+    <div class="logo">🎤 TalentSpark</div>
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#talents">Categories</a>
+        <a href="#schedule">Schedule</a>
+        <a href="#prizes">Prizes</a>
+        <a href="#register">Register</a>
+    </nav>
+</header>
+
+<section class="home" id="home">
+    <div>
+        <h1>🎤 TalentSpark 2026</h1>
+        <h2>Where Your Talent Shines ✨</h2>
         <p>
-            🎤 TalentSpark 2026 | Let Your Talent Shine!
+            A colourful celebration of creativity, confidence
+            and extraordinary student talent.
         </p>
 
-        <p>
-            © 2026 TalentSpark
+        <div id="countdown">Talent awaits you! 🎉</div>
+
+        <a href="#register" class="button">Register Now →</a>
+    </div>
+</section>
+
+<section id="about">
+    <h2>✨ About TalentSpark</h2>
+    <div class="about">
+        <p class="desc">
+            TalentSpark is a college talent show where students
+            can showcase their creativity and skills through
+            singing, dancing, instrumental music and special talents.
         </p>
+    </div>
+</section>
 
-    </footer>
+<section id="talents">
+    <h2>🎭 Talent Categories</h2>
+    <p class="desc">Choose your category and let your talent shine!</p>
 
+    <div class="cards">
 
-    <!-- JavaScript -->
+        <div class="card">
+            <div class="icon">🎤</div>
+            <h3>Singing</h3>
+            <p>Showcase your voice and musical talent.</p>
+        </div>
 
-    <script>
+        <div class="card">
+            <div class="icon">💃</div>
+            <h3>Dancing</h3>
+            <p>Bring your best moves to the stage.</p>
+        </div>
 
-        function registerUser(event) {
+        <div class="card">
+            <div class="icon">🎸</div>
+            <h3>Instrumental</h3>
+            <p>Perform using your favourite instrument.</p>
+        </div>
 
-            event.preventDefault();
+        <div class="card">
+            <div class="icon">🎭</div>
+            <h3>Special Talent</h3>
+            <p>Show us any unique skill or performance.</p>
+        </div>
 
-            let name =
-                document.getElementById("name").value;
+    </div>
+</section>
 
-            let talent =
-                document.getElementById("talent").value;
+<section id="schedule">
+    <h2>🕒 Event Schedule</h2>
 
-            alert(
-                "🎉 Registration Successful!\n\n" +
-                "Welcome " + name + "!\n" +
-                "Talent: " + talent +
-                "\n\nGood luck at TalentSpark! 🎤"
-            );
+    <div class="schedule">
+        <div class="event"><strong>09:00 AM</strong> — Registration</div>
+        <div class="event"><strong>10:00 AM</strong> — Auditions</div>
+        <div class="event"><strong>01:00 PM</strong> — Lunch Break</div>
+        <div class="event"><strong>02:00 PM</strong> — Final Performances</div>
+        <div class="event"><strong>05:00 PM</strong> — Judges' Results</div>
+        <div class="event"><strong>05:30 PM</strong> — Prize Distribution</div>
+    </div>
+</section>
 
-        }
+<section id="prizes">
+    <h2>🏆 Prizes</h2>
 
-    </script>
+    <div class="cards">
 
+        <div class="card prize-card">
+            <div class="prize">🥇</div>
+            <h3>1st Prize</h3>
+            <p>₹10,000 + Trophy</p>
+        </div>
+
+        <div class="card prize-card">
+            <div class="prize">🥈</div>
+            <h3>2nd Prize</h3>
+            <p>₹5,000 + Trophy</p>
+        </div>
+
+        <div class="card prize-card">
+            <div class="prize">🥉</div>
+            <h3>3rd Prize</h3>
+            <p>₹3,000 + Trophy</p>
+        </div>
+
+    </div>
+</section>
+
+<section id="register">
+    <h2>📝 Register for TalentSpark</h2>
+    <p class="desc">Ready to shine? Register now!</p>
+
+    <form onsubmit="registerUser(event)">
+
+        <input type="text" id="name"
+               placeholder="Enter your name" required>
+
+        <input type="email" id="email"
+               placeholder="Enter your email" required>
+
+        <input type="text" id="college"
+               placeholder="Enter your college name" required>
+
+        <select id="talent" required>
+            <option value="">Select your talent</option>
+            <option>Singing</option>
+            <option>Dancing</option>
+            <option>Instrumental</option>
+            <option>Special Talent</option>
+        </select>
+
+        <button type="submit">🎉 SUBMIT REGISTRATION</button>
+
+    </form>
+</section>
+
+<footer>
+    <p>🎤 <span>TalentSpark 2026</span> | Let Your Talent Shine!</p>
+    <p>© 2026 TalentSpark</p>
+</footer>
+
+<script>
+
+function registerUser(event){
+    event.preventDefault();
+
+    let name = document.getElementById("name").value;
+    let talent = document.getElementById("talent").value;
+
+    alert(
+        "🎉 Registration Successful!\n\n" +
+        "Welcome " + name + "!\n" +
+        "Talent: " + talent +
+        "\n\nGood luck at TalentSpark! 🎤"
+    );
+}
+
+</script>
 
 </body>
-
 </html>
